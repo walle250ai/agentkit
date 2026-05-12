@@ -1,0 +1,72 @@
+[
+  {
+    "id": "task_001",
+    "task": "What are the main challenges facing New Zealand's dairy industry in 2025-2026?",
+    "expected_topics": ["profitability", "environmental regulations", "water quality", "export markets", "technology adoption"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_002",
+    "task": "How is New Zealand's technology sector evolving with AI and startups?",
+    "expected_topics": ["AI adoption", "startup ecosystem", "government funding", "talent retention", "innovation hubs"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_003",
+    "task": "What are the key business opportunities in New Zealand's tourism industry post-pandemic?",
+    "expected_topics": ["sustainable tourism", "international visitors", "domestic tourism", "infrastructure", "digital transformation"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_004",
+    "task": "Explain New Zealand's climate change policies and carbon neutrality goals for 2050.",
+    "expected_topics": ["carbon neutrality", "emissions trading scheme", "renewable energy", "agricultural emissions", "policy implementation"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_005",
+    "task": "How is New Zealand's horticulture sector adapting to climate change?",
+    "expected_topics": ["crop diversification", "water management", "sustainable practices", "export growth", "climate resilience"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_006",
+    "task": "What are the current trends in New Zealand's housing market and affordability?",
+    "expected_topics": ["housing prices", "supply constraints", "interest rates", "government policies", "rental market"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_007",
+    "task": "How is New Zealand developing its renewable energy infrastructure?",
+    "expected_topics": ["wind power", "solar energy", "geothermal", "grid modernization", "energy storage"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_008",
+    "task": "What are the main export opportunities for New Zealand in the Asia-Pacific region?",
+    "expected_topics": ["free trade agreements", "agricultural exports", "services trade", "digital economy", "market access"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_009",
+    "task": "How is New Zealand's healthcare system evolving with digital health technologies?",
+    "expected_topics": ["telehealth", "electronic health records", "AI in healthcare", "patient care", "healthcare funding"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  },
+  {
+    "id": "task_010",
+    "task": "What is New Zealand doing to preserve and promote Māori economic development?",
+    "expected_topics": ["Māori businesses", "cultural tourism", " Treaty partnerships", "innovation", "economic growth", "resource management"],
+    "min_word_count": 300,
+    "should_cite_sources": true
+  }
+]

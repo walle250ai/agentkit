@@ -1,0 +1,32 @@
+# Environment variables - NEVER commit real keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/chroma/
+data/temp/
+
+# Logs
+*.log
+
+# Internal documents
+第一轮验收报告.txt
+使用方式.txt
+.github/

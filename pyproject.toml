@@ -1,0 +1,45 @@
+[tool.poetry]
+name = "agentkit"
+version = "0.1.0"
+description = "A configurable multi-agent research framework built with LangGraph"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{ include = "*", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langgraph = "^0.2"
+langchain = "^0.3"
+langchain-openai = "^0.2"
+langchain-anthropic = "^0.3"
+langchain-community = "^0.3"
+langsmith = "^0.2"
+tavily-python = "^0.5"
+chromadb = "^0.6"
+redis = "^5.2"
+fastapi = "^0.115"
+uvicorn = "^0.32"
+streamlit = "^1.40"
+pydantic = "^2.10"
+pydantic-settings = "^2.6"
+structlog = "^24.4"
+rich = "^13.9"
+matplotlib = "^3.9"
+plotly = "^5.24"
+RestrictedPython = "^7.4"
+httpx = "^0.28"
+tenacity = "^9.0"
+requests = "^2.32"
+weasyprint = "^62.0"
+streamlit-mermaid = "^0.2"
+websockets = "^13.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+black = "^24.0"
+ruff = "^0.6"
+mypy = "^1.10"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
